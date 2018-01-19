@@ -2,3 +2,4 @@
 ## Содержание
 * [Введение](https://github.com/maxstroy21/projectionmodelingrus/wiki/Introduction)
 * [Методика моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Modeling-technique)
+** [Моделирование событий и операций](https://github.com/maxstroy21/projectionmodelingrus/wiki/Modeling-of-events-and-transactions)
