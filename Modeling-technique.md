@@ -18,5 +18,5 @@
 2. Необходимо научиться связывать 4-Д объемы между собой связями. 
 
 ## В этой главе
-* [Моделирование событий и операций](https://github.com/maxstroy21/projectionmodelingrus/wiki/Modeling-of-events-and-transactions)
 * [Моделирование объектов](https://github.com/maxstroy21/projectionmodelingrus/wiki/Modeling-objects)
+* [Моделирование событий и операций](https://github.com/maxstroy21/projectionmodelingrus/wiki/Modeling-of-events-and-transactions)
