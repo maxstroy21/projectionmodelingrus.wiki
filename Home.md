@@ -7,6 +7,7 @@
 * [Пространственные структурные элементы парадигмы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Spatial---temporal-structure-of-the-model)
    * [Пространственные структурные элементы парадигмы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Spatial-structural-elements)
    * [Временные структурные элементы парадигмы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Temporal-structural-elements)
+   * [Смешанные пространственно-временные структурные элементы парадигмы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Mixed-Model-Structures)
 * [Методика моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Modeling-technique)
 ### Статика
    * [Свойство и объект](https://github.com/maxstroy21/projectionmodelingrus/wiki/Modeling-objects)
