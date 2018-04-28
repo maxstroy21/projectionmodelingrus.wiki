@@ -7,7 +7,7 @@
 * [Пространственные и  временные структурные элементы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Spatial---temporal-structure-of-the-model)
    * [Пространственные структурные элементы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Spatial-structural-elements)
    * [Временные структурные элементы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Temporal-structural-elements)
-   * [Смешанные пространственно-временные структурные элементы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Mixed-Model-Structures)
+   * [Моделирование динамики](https://github.com/maxstroy21/projectionmodelingrus/wiki/Mixed-Model-Structures)
    * [Свалка](https://github.com/maxstroy21/projectionmodelingrus/wiki/dump)
 * [Ассоциации между разными свойствами пространства как основа для создания объектов, свойств и действий](https://github.com/maxstroy21/projectionmodelingrus/wiki/Associations-between-different-properties-of-space)
 * [Методика моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Modeling-technique)
