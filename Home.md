@@ -4,7 +4,7 @@
 * [Модель без атрибутов и без действий](https://github.com/maxstroy21/projectionmodelingrus/wiki/Model-without-attributes)
 * [Три значения глагола](https://github.com/maxstroy21/projectionmodelingrus/wiki/Three-meanings-of-the-verb)
 * [Отличие акта деятельности от деятельности](https://github.com/maxstroy21/projectionmodelingrus/wiki/the-ambiguity-of-the-word-%22operation%22)
-* [Представление о пространстве](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-notion-of-space)
+* [Представление о времени и пространстве](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-notion-of-space)
 * [Представление о времени](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-idea-of-time)
 * [Пространственные и  временные структурные элементы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Spatial---temporal-structure-of-the-model)
    * [Пространственные структурные элементы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Spatial-structural-elements)
