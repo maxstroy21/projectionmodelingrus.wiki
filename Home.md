@@ -5,7 +5,7 @@
 * [Три значения глагола](https://github.com/maxstroy21/projectionmodelingrus/wiki/Three-meanings-of-the-verb)
 * [Отличие акта деятельности от деятельности](https://github.com/maxstroy21/projectionmodelingrus/wiki/the-ambiguity-of-the-word-%22operation%22)
 * [Представление о времени и пространстве](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-notion-of-space)
-* [Три способа создания под-пространств и под-времен](https://github.com/maxstroy21/projectionmodelingrus/wiki/Three-ways-of-constructing)
+* [Три способа организации под-пространств и под-времен](https://github.com/maxstroy21/projectionmodelingrus/wiki/Three-ways-of-constructing)
 * [Представление о времени](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-idea-of-time)
 * [Пространственные и  временные структурные элементы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Spatial---temporal-structure-of-the-model)
    * [Пространственные структурные элементы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Spatial-structural-elements)
