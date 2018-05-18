@@ -10,6 +10,7 @@
 * [Представление о времени и пространстве (время)](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-idea-of-time1)
 * [Представление о времени и пространстве (пространство + время)](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-notion-of-space-and-time)
 * [Понятие о множестве](https://github.com/maxstroy21/projectionmodelingrus/wiki/concept-of-set)
+* [стандартные концепты](https://github.com/maxstroy21/projectionmodelingrus/wiki/standard-concepts)
 * [Построение сложных концептов](https://github.com/maxstroy21/projectionmodelingrus/wiki/construction-of-complex-representations)
 * [Восприятие пространственных структур](https://github.com/maxstroy21/projectionmodelingrus/wiki/Perception-of-space)
 * [Три способа организации под-пространств и под-времен](https://github.com/maxstroy21/projectionmodelingrus/wiki/Three-ways-of-constructing)
