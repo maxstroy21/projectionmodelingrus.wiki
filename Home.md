@@ -7,7 +7,7 @@
 * [Наследие мифологического сознания](https://github.com/maxstroy21/projectionmodelingrus/wiki/the-ambiguity-of-the-word-%22operation%22)
 * [Восприятие и интерпретация](https://github.com/maxstroy21/projectionmodelingrus/wiki/perception-and-interpretation)
 * [Представление о пространстве](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-notion-of-space)
-* [Представление о времени)](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-idea-of-time1)
+* [Представление о времени](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-idea-of-time1)
 * [Представление о времени и пространстве](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-notion-of-space-and-time)
 * [Понятие о множестве](https://github.com/maxstroy21/projectionmodelingrus/wiki/concept-of-set)
 * [Атомарные концепты](https://github.com/maxstroy21/projectionmodelingrus/wiki/standard-concepts)
