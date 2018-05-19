@@ -1,4 +1,4 @@
-# Добро пожаловать в проекционное моделирование!
+# Бизнес анализ для физиков и математиков. Добро пожаловать в проекционное моделирование!
 ## Содержание
 * [Эпиграф](https://github.com/maxstroy21/projectionmodelingrus/wiki/joke)
 * [Введение](https://github.com/maxstroy21/projectionmodelingrus/wiki/Introduction)
