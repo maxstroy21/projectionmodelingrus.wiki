@@ -12,6 +12,7 @@
 * [Понятие о множестве](https://github.com/maxstroy21/projectionmodelingrus/wiki/concept-of-set)
 * [Атомарные концепты](https://github.com/maxstroy21/projectionmodelingrus/wiki/standard-concepts)
 * [Сложные концепты](https://github.com/maxstroy21/projectionmodelingrus/wiki/construction-of-complex-representations)
+* [Построение полной картины мира](https://github.com/maxstroy21/projectionmodelingrus/wiki/Building-the-complete-picture)
 * [Восприятие пространственных структур](https://github.com/maxstroy21/projectionmodelingrus/wiki/Perception-of-space)
 * [Три способа организации под-пространств и под-времен](https://github.com/maxstroy21/projectionmodelingrus/wiki/Three-ways-of-constructing)
 * [Представление о времени](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-idea-of-time)
