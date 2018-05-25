@@ -9,7 +9,7 @@
 * [Представление о пространстве](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-notion-of-space)
 * [Представление о времени](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-idea-of-time1)
 * [Представление о времени и пространстве](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-notion-of-space-and-time)
-* [Понятие о множестве](https://github.com/maxstroy21/projectionmodelingrus/wiki/concept-of-set)
+* [Представление об однородности: спектр Фурье-преобразования и множество однотипных элементов](https://github.com/maxstroy21/projectionmodelingrus/wiki/concept-of-set)
 * [Атомарные концепты](https://github.com/maxstroy21/projectionmodelingrus/wiki/standard-concepts)
 * [Сложные концепты](https://github.com/maxstroy21/projectionmodelingrus/wiki/construction-of-complex-representations)
 * [Построение полной картины мира](https://github.com/maxstroy21/projectionmodelingrus/wiki/Building-the-complete-picture)
