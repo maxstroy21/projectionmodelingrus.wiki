@@ -11,7 +11,7 @@
 * [Представление о времени](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-idea-of-time1)
    * [Представление о времени (краткое изложение)](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-idea-of-time-2)
 * [Представление о времени и пространстве](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-notion-of-space-and-time)
-   * [Представление о времени и пространстве (краткое изложение)](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-notion-of-space-and-time)
+   * [Представление о времени и пространстве (краткое изложение)](https://github.com/maxstroy21/projectionmodelingrus/wiki/The-notion-of-space-and-time-2)
 * [Представление об однородности пространства-времени](https://github.com/maxstroy21/projectionmodelingrus/wiki/concept-of-set)
 * [Атомарные понятия](https://github.com/maxstroy21/projectionmodelingrus/wiki/standard-concepts)
 * [Сложные концепты](https://github.com/maxstroy21/projectionmodelingrus/wiki/construction-of-complex-representations)
