@@ -24,6 +24,7 @@
    * [Временные структурные элементы моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Temporal-structural-elements)
    * [Моделирование динамики](https://github.com/maxstroy21/projectionmodelingrus/wiki/Mixed-Model-Structures)
    * [Свалка](https://github.com/maxstroy21/projectionmodelingrus/wiki/dump)
+       * [Статья](https://github.com/maxstroy21/projectionmodelingrus/wiki/Article)
 * [Ассоциации между разными свойствами пространства как основа для создания объектов, свойств и действий](https://github.com/maxstroy21/projectionmodelingrus/wiki/Associations-between-different-properties-of-space)
 * [Методика моделирования](https://github.com/maxstroy21/projectionmodelingrus/wiki/Modeling-technique)
 ### Статика
