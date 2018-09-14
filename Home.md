@@ -34,3 +34,7 @@
 
 ### Динамика
    * [Моделирование событий и операций](https://github.com/maxstroy21/projectionmodelingrus/wiki/Modeling-of-events-and-transactions)
+
+# Фоксфорд 
+
+* [Обучение](https://github.com/maxstroy21/projectionmodelingrus/wiki/foxford)
