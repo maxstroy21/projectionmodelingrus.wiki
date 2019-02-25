@@ -1,6 +1,6 @@
 # Бизнес анализ для физиков и математиков. Добро пожаловать в проекционное моделирование!
 ## Содержание
-* [Эпиграф](https://github.com/maxstroy21/projectionmodelingrus/wiki/joke)
+* [Анекдот про философию](https://github.com/maxstroy21/projectionmodelingrus/wiki/joke)
 * [Введение](https://github.com/maxstroy21/projectionmodelingrus/wiki/Introduction)
 * [Модель без атрибутов и без действий](https://github.com/maxstroy21/projectionmodelingrus/wiki/Model-without-attributes)
 * [Три значения глагола](https://github.com/maxstroy21/projectionmodelingrus/wiki/Three-meanings-of-the-verb)
